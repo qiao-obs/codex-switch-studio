@@ -1,0 +1,21 @@
+# Local vault, credentials, and snapshots (NEVER commit personal data!)
+vault/
+.runtime.json
+.edge-app-profile/
+
+# Machine-specific binary shortcuts
+*.lnk
+
+# Python & build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+dist/
+release/
+*.zip
+*.log
+*.bak
+.DS_Store
+Thumbs.db

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Codex Switch Studio Banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="55%" stop-color="#131C31"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="glowIndigo" cx="18%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowEmerald" cx="84%" cy="76%" r="52%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="indigoPill" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <linearGradient id="emeraldPill" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="iconTile" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0B1120"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="22" fill="url(#glowIndigo)"/>
+  <rect width="1200" height="320" rx="22" fill="url(#glowEmerald)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="21" fill="none" stroke="#94A3B8" stroke-opacity="0.18" stroke-width="1.5"/>
+
+  <!-- Subtle architectural grid dots -->
+  <g fill="#94A3B8" fill-opacity="0.12">
+    <circle cx="960" cy="60" r="1.8"/><circle cx="992" cy="60" r="1.8"/><circle cx="1024" cy="60" r="1.8"/><circle cx="1056" cy="60" r="1.8"/><circle cx="1088" cy="60" r="1.8"/><circle cx="1120" cy="60" r="1.8"/>
+    <circle cx="960" cy="92" r="1.8"/><circle cx="992" cy="92" r="1.8"/><circle cx="1024" cy="92" r="1.8"/><circle cx="1056" cy="92" r="1.8"/><circle cx="1088" cy="92" r="1.8"/><circle cx="1120" cy="92" r="1.8"/>
+    <circle cx="960" cy="124" r="1.8"/><circle cx="992" cy="124" r="1.8"/><circle cx="1024" cy="124" r="1.8"/><circle cx="1056" cy="124" r="1.8"/><circle cx="1088" cy="124" r="1.8"/><circle cx="1120" cy="124" r="1.8"/>
+  </g>
+
+  <!-- App Emblem -->
+  <g transform="translate(88, 92)">
+    <rect width="136" height="136" rx="32" fill="url(#iconTile)" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="2"/>
+    <rect x="26" y="34" width="84" height="28" rx="14" fill="url(#indigoPill)"/>
+    <circle cx="96" cy="48" r="10.5" fill="#FFFFFF"/>
+    <rect x="26" y="74" width="84" height="28" rx="14" fill="url(#emeraldPill)"/>
+    <circle cx="40" cy="88" r="10.5" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Title & Copy -->
+  <g transform="translate(262, 108)">
+    <text x="0" y="38" fill="#F8FAFC" font-family="'Segoe UI Variable Display','Segoe UI','Microsoft YaHei UI',sans-serif" font-size="48" font-weight="700" letter-spacing="-1">Codex Switch Studio</text>
+    <text x="2" y="78" fill="#94A3B8" font-family="'Segoe UI Variable Text','Segoe UI','Microsoft YaHei UI',sans-serif" font-size="19" font-weight="400">外科手术级无损切换台 · 官方 ChatGPT 账号与自配中转站零损坏双模式控制台</text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(0, 104)">
+      <rect x="0" y="0" width="176" height="32" rx="16" fill="#10B981" fill-opacity="0.16" stroke="#34D399" stroke-opacity="0.35"/>
+      <text x="88" y="21" text-anchor="middle" fill="#6EE7B7" font-family="'Segoe UI','Microsoft YaHei UI',sans-serif" font-size="13" font-weight="600">SHA-256 尾部零改动锁</text>
+
+      <rect x="190" y="0" width="152" height="32" rx="16" fill="#6366F1" fill-opacity="0.18" stroke="#818CF8" stroke-opacity="0.38"/>
+      <text x="266" y="21" text-anchor="middle" fill="#C7D2FE" font-family="'Segoe UI','Microsoft YaHei UI',sans-serif" font-size="13" font-weight="600">零依赖纯 Python 3.11+</text>
+
+      <rect x="356" y="0" width="166" height="32" rx="16" fill="#F8FAFC" fill-opacity="0.08" stroke="#CBD5E1" stroke-opacity="0.22"/>
+      <text x="439" y="21" text-anchor="middle" fill="#E2E8F0" font-family="'Segoe UI','Microsoft YaHei UI',sans-serif" font-size="13" font-weight="600">时光机快照 · 一键回滚</text>
+
+      <rect x="536" y="0" width="164" height="32" rx="16" fill="#F8FAFC" fill-opacity="0.08" stroke="#CBD5E1" stroke-opacity="0.22"/>
+      <text x="618" y="21" text-anchor="middle" fill="#E2E8F0" font-family="'Segoe UI','Microsoft YaHei UI',sans-serif" font-size="13" font-weight="600">GUI + PowerShell CLI</text>
+    </g>
+  </g>
+</svg>
