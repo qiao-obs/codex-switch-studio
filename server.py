@@ -71,22 +71,55 @@ def launch_desktop_window(url: str) -> bool:
     return False
 
 
+def _is_pid_running(pid: int) -> bool:
+    if pid <= 0:
+        return False
+    if os.name == "nt":
+        try:
+            import ctypes
+
+            SYNCHRONIZE = 0x00100000
+            PROCESS_QUERY_LIMITED_INFORMATION = 0x1000
+            h = ctypes.windll.kernel32.OpenProcess(SYNCHRONIZE | PROCESS_QUERY_LIMITED_INFORMATION, False, int(pid))
+            if not h:
+                return False
+            try:
+                exit_code = ctypes.c_ulong()
+                if ctypes.windll.kernel32.GetExitCodeProcess(h, ctypes.byref(exit_code)):
+                    return exit_code.value == 259  # STILL_ACTIVE
+                return True
+            finally:
+                ctypes.windll.kernel32.CloseHandle(h)
+        except Exception:
+            return True
+    try:
+        os.kill(pid, 0)
+        return True
+    except OSError:
+        return False
+
+
 def try_reuse_running_instance() -> Optional[str]:
     """If an existing healthy Codex Switch Studio server is running, return its launch URL."""
     if not RUNTIME_FILE.exists():
         return None
     try:
         info = json.loads(RUNTIME_FILE.read_text(encoding="utf-8"))
+        pid = int(info.get("pid", 0))
         port = int(info.get("port", 0))
         token = str(info.get("token", ""))
-        if not port or not token:
+        if not port or not token or not _is_pid_running(pid):
+            try:
+                RUNTIME_FILE.unlink()
+            except OSError:
+                pass
             return None
         req = urllib.request.Request(
             f"http://127.0.0.1:{port}/api/ping",
             headers={"X-Switch-Token": token},
         )
         opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
-        with opener.open(req, timeout=0.8) as resp:
+        with opener.open(req, timeout=0.5) as resp:
             if resp.status == 200:
                 return f"http://127.0.0.1:{port}/?token={urllib.parse.quote(token)}"
     except Exception:

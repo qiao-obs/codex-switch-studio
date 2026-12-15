@@ -81,7 +81,7 @@
 
 ### 方式 A：下载开箱即用压缩包（最适合直接发给朋友）
 
-1. 前往 [**Releases 最新版本**](https://github.com/qiao-obs/codex-switch-studio/releases/latest) 下载 `CodexSwitchStudio-v1.0.0-win.zip` 并解压到任意英文目录（例如 `C:\Users\<你的用户名>\CodexSwitchStudio`）。
+1. 前往 [**Releases 最新版本**](https://github.com/qiao-obs/codex-switch-studio/releases/latest) 下载 `CodexSwitchStudio-v*-win.zip` 并解压到任意英文目录（例如 `C:\Users\<你的用户名>\CodexSwitchStudio`）。
 2. 双击目录内的 **`一键创建快捷方式.bat`**（自动在**桌面**与**开始菜单**生成带定制图标的无黑框快捷方式）。
 3. 双击桌面的 **Codex Switch Studio** 图标（或按 `Win` 键搜 `Codex Switch`）立即启动！
 
